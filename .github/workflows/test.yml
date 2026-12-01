@@ -1,4 +1,4 @@
-name: Testing
+name: Spock testing with Gradle
 
 on:
   push:
