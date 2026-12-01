@@ -1,5 +1,5 @@
 # Advent of Code - 2026
-![badge](https://github.com/VR4J/advent-of-code-2026/actions/workflows/test.yml/badge.svg?branch=main)
+![badge](https://github.com/VR4J/advent-of-code-2026/workflows/test.yml/badge.svg?branch=main)
 
 Written in [Kotlin](https://kotlinlang.org/).
 
